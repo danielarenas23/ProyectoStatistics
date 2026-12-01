@@ -2,7 +2,7 @@
 source("eval_funcs.R")
 source("funciones_dummy.R")
 
-datos <- read.csv("datos/stock_returns_train.csv")
+datos <- read.csv("stock_returns_train.csv")
 activos <- paste0("X", 1:5)
 ajuste <- datos[1:258, activos, drop = FALSE]
 validacion <- datos[259:378, activos, drop = FALSE]
